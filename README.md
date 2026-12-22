@@ -1,6 +1,6 @@
 # Non-Existence of Uniform $S$-Pure-Injective Envelopes (Pandey & Pandey 2026, Problem 11.5, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543368.svg)](https://doi.org/10.5281/zenodo.25543368)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](UspureInjectiveEnvelopes.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science PR #4992](https://img.shields.io/badge/unsolved--science-PR%20%234992-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4992)
@@ -47,3 +47,9 @@ The third part of Problem 11.5 (whether there exists a topological space whose c
 lean UspureInjectiveEnvelopes.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543368](https://doi.org/10.5281/zenodo.25543368)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543367](https://doi.org/10.5281/zenodo.25543367)
+- **Zenodo Record:** https://zenodo.org/record/25543368

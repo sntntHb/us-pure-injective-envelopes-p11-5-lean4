@@ -1,0 +1,28 @@
+{
+  "title": "Non-Existence of Uniform S-Pure-Injective Preenvelopes and Envelopes (Lean 4)",
+  "description": "<p>This work resolves the first two parts of Problem 11.5 (p. 344) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). Problem 11.5 asks to develop a theory of u-S-pure-injective modules and determine whether u-S-pure-injective envelopes exist in general.</p><p>We develop the theory and answer the envelope question negatively: u-S-pure-injective envelopes—and even preenvelopes—do not exist in general, even over the Noetherian UFD R = ℤ[x] with S = {xⁿ : n ∈ ℕ}. We prove the three-way equivalence between pure-extension u-S-pure-injectivity, Pext¹_R annihilation, and factorization of s · id_E through a pure-injective hull (<code>usPureInjective_iff_pext_and_factors</code>); prove closure under summands, finite sums, and arbitrary direct products for fixed s ∈ S or weakly absorbing S (<code>fixedSPureInjective_directProd</code>); and prove every summand-closed preenveloping class is closed under direct products (<code>preenveloping_imp_closed_under_prod</code>). Setting Eₙ = (ℤ[x]/(x^(n+1)))^(ℕ), each Eₙ is u-S-torsion (hence u-S-pure-injective), yet ∏ Eₙ fails to be u-S-pure-injective (<code>counterexample_prod_not_usPureInjective</code>, <code>not_enveloping_usPureInjective</code>), ruling out envelopes for any summand-closed class between u-S-torsion and u-S-pure-injective modules.</p><p>Verified in <code>UspureInjectiveEnvelopes.lean</code> (1,165 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms and zero warnings, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/us-pure-injective-envelopes-p11-5-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "uniform S-purity",
+    "pure-injective modules",
+    "preenvelopes",
+    "module envelopes",
+    "commutative algebra",
+    "homological algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
